@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+jinja2
+python-multipart
+pydantic
+python-dotenv
+google-generativeai
+google-genai
+mutagen
+httpx
+
+# Project 2 (FAQ Voicebot) — RAG dependencies
+sentence-transformers
+faiss-cpu
+numpy

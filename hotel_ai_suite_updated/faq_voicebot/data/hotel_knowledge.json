@@ -1,0 +1,312 @@
+{
+  "hotel": {
+    "name": "The Grand Praxis Hotel",
+    "tagline": "Where comfort meets elegance",
+    "location": {
+      "address": "12 Marina Crescent, Chennai, Tamil Nadu 600001, India",
+      "landmark": "Opposite Express Avenue Mall, 2 km from Chennai Central Railway Station",
+      "city": "Chennai",
+      "country": "India"
+    },
+    "contact": {
+      "front_desk": "+91-44-2200-1100",
+      "reservations": "+91-44-2200-1200",
+      "email": "reservations@grandpraxis.com",
+      "whatsapp": "+91-98400-11234"
+    },
+    "star_rating": 5,
+    "total_rooms": 220
+  },
+
+  "check_in_check_out": {
+    "check_in_time": "2:00 PM",
+    "check_out_time": "12:00 PM (noon)",
+    "early_check_in": {
+      "available": true,
+      "subject_to": "Room availability",
+      "fee": "Half-day charge if before 8:00 AM",
+      "complimentary": "If room is available and guest is a loyalty member"
+    },
+    "late_check_out": {
+      "available": true,
+      "until": "3:00 PM",
+      "fee": "50% of room rate for extensions up to 3:00 PM, full day charge after"
+    },
+    "express_checkout": true
+  },
+
+  "room_types": [
+    {
+      "id": "DLX_KING",
+      "name": "Deluxe King Room",
+      "size_sqft": 380,
+      "bed_type": "1 King bed",
+      "max_occupancy": 2,
+      "floor_range": "4th to 8th floor",
+      "view": "City view",
+      "price_per_night_inr": 8500,
+      "description": "A spacious room featuring a plush king-size bed, marble bathroom with a rain shower, a work desk with high-speed Wi-Fi, and stunning city views.",
+      "amenities": ["Rain shower", "Smart TV 55-inch", "Mini bar", "In-room safe", "Nespresso machine", "Blackout curtains", "Iron and ironing board"]
+    },
+    {
+      "id": "DLX_TWIN",
+      "name": "Deluxe Twin Room",
+      "size_sqft": 380,
+      "bed_type": "2 Single beds",
+      "max_occupancy": 2,
+      "floor_range": "4th to 8th floor",
+      "view": "City view",
+      "price_per_night_inr": 8500,
+      "description": "Ideal for friends or colleagues travelling together. Offers two separate beds, a large wardrobe, work desk, and all the premium amenities of our Deluxe category.",
+      "amenities": ["Rain shower", "Smart TV 55-inch", "Mini bar", "In-room safe", "Nespresso machine", "Blackout curtains", "Iron and ironing board"]
+    },
+    {
+      "id": "PREMIER_OCEAN",
+      "name": "Premier Ocean View Room",
+      "size_sqft": 450,
+      "bed_type": "1 King bed",
+      "max_occupancy": 2,
+      "floor_range": "9th to 14th floor",
+      "view": "Partial ocean view",
+      "price_per_night_inr": 11000,
+      "description": "Wake up to a breathtaking partial ocean view from a higher floor. This room features a larger seating area, a soaking bathtub in addition to a rain shower, and enhanced room amenities.",
+      "amenities": ["Rain shower", "Soaking bathtub", "Smart TV 65-inch", "Mini bar", "In-room safe", "Nespresso machine", "Plush bathrobes and slippers", "Pillow menu", "Evening turndown service"]
+    },
+    {
+      "id": "EXEC_SUITE",
+      "name": "Executive Suite",
+      "size_sqft": 700,
+      "bed_type": "1 King bed",
+      "max_occupancy": 3,
+      "floor_range": "15th to 18th floor",
+      "view": "Panoramic city and ocean view",
+      "price_per_night_inr": 18000,
+      "description": "A luxurious suite with a separate living room, dining area for 4, a fully stocked bar, and access to the exclusive Executive Lounge with complimentary breakfast and evening cocktails.",
+      "amenities": ["Separate living room", "Jacuzzi", "Rain shower", "Smart TV 75-inch", "Fully stocked bar", "Nespresso machine", "Executive Lounge access", "Complimentary breakfast", "Evening cocktails in lounge", "Priority housekeeping", "Evening turndown service", "Complimentary airport transfer (one-way)"]
+    },
+    {
+      "id": "PRESIDENTIAL",
+      "name": "Presidential Suite",
+      "size_sqft": 1500,
+      "bed_type": "1 King bed + 1 sofa bed",
+      "max_occupancy": 4,
+      "floor_range": "19th floor (top floor)",
+      "view": "360-degree panoramic ocean and city view",
+      "price_per_night_inr": 45000,
+      "description": "The pinnacle of luxury. A private suite spanning the entire top floor with two bedrooms, a grand living and dining room, a private terrace, a butler service, and curated in-room dining experiences.",
+      "amenities": ["Private terrace", "Butler service 24/7", "Jacuzzi on terrace", "Private dining setup", "Grand piano in living room", "Two smart TVs", "Curated minibar with premium spirits", "Complimentary airport transfer (both ways)", "Spa credits worth INR 5,000", "Complimentary breakfast for all guests"]
+    }
+  ],
+
+  "dining": [
+    {
+      "name": "Samai — The All Day Diner",
+      "type": "Multi-cuisine buffet and à la carte",
+      "location": "Ground floor, lobby level",
+      "timings": {
+        "breakfast": "7:00 AM – 10:30 AM",
+        "lunch": "12:30 PM – 3:00 PM",
+        "dinner": "7:00 PM – 11:00 PM"
+      },
+      "cuisine": ["Indian", "Continental", "Asian", "Live stations"],
+      "dress_code": "Smart casual",
+      "reservations": "Recommended for dinner, walk-ins welcome for breakfast and lunch",
+      "average_cost_per_person_inr": 1800
+    },
+    {
+      "name": "Koi — Japanese Specialty Restaurant",
+      "type": "Fine dining",
+      "location": "17th floor",
+      "timings": {
+        "lunch": "12:00 PM – 3:00 PM",
+        "dinner": "7:00 PM – 11:30 PM"
+      },
+      "cuisine": ["Sushi", "Sashimi", "Teppanyaki", "Ramen"],
+      "dress_code": "Smart casual to formal",
+      "reservations": "Mandatory, book at least 24 hours in advance",
+      "average_cost_per_person_inr": 4500,
+      "highlights": "Teppanyaki live counter, ocean view seating, extensive sake menu"
+    },
+    {
+      "name": "Amber — Rooftop Bar and Lounge",
+      "type": "Bar and lounge",
+      "location": "Rooftop, 20th floor",
+      "timings": {
+        "open": "5:00 PM – 1:00 AM (Monday to Sunday)"
+      },
+      "cuisine": ["Tapas", "Finger foods", "Craft cocktails", "Premium spirits"],
+      "dress_code": "Smart casual",
+      "reservations": "Walk-ins welcome, table reservations available on weekends",
+      "average_cost_per_person_inr": 2500,
+      "highlights": "Panoramic city skyline view, DJ on Fridays and Saturdays"
+    },
+    {
+      "name": "In-Room Dining",
+      "type": "24-hour room service",
+      "available": true,
+      "menu": "Full hotel menu available 24 hours",
+      "delivery_time_minutes": 30,
+      "surcharge_inr": 150
+    }
+  ],
+
+  "facilities_and_amenities": {
+    "pool": {
+      "name": "The Blue Infinity Pool",
+      "location": "10th floor podium",
+      "timings": "6:00 AM – 10:00 PM",
+      "type": "Outdoor infinity pool with city view",
+      "pool_bar": true,
+      "pool_bar_timings": "10:00 AM – 8:00 PM"
+    },
+    "spa": {
+      "name": "Serenova Spa and Wellness",
+      "location": "11th floor",
+      "timings": "9:00 AM – 9:00 PM",
+      "treatments": ["Swedish massage", "Ayurvedic therapies", "Hot stone massage", "Couple's package", "Facial treatments", "Body scrubs"],
+      "advance_booking": "Recommended 24 hours prior",
+      "contact": "Extension 2211 or email spa@grandpraxis.com"
+    },
+    "gym": {
+      "name": "Praxis Fitness Studio",
+      "location": "11th floor (adjacent to spa)",
+      "timings": "5:00 AM – 11:00 PM",
+      "equipment": ["Cardio machines", "Free weights", "Resistance machines", "Stretch zone"],
+      "personal_trainer": {
+        "available": true,
+        "booking": "Front desk or gym reception",
+        "cost_per_session_inr": 1200
+      }
+    },
+    "business_center": {
+      "location": "Mezzanine floor",
+      "timings": "24 hours",
+      "services": ["High-speed printing", "Scanning", "Secretarial support", "Video conferencing rooms"]
+    },
+    "parking": {
+      "valet_available": true,
+      "self_parking": true,
+      "cost_per_day_inr": 250,
+      "ev_charging": true
+    },
+    "laundry": {
+      "same_day_service": true,
+      "express_service": true,
+      "timings": "Collected before 9:00 AM for same-day return by 6:00 PM"
+    }
+  },
+
+  "meeting_and_events": [
+    {
+      "name": "Grand Ballroom",
+      "capacity": 500,
+      "type": "Banquet and conference",
+      "location": "2nd floor",
+      "features": ["Built-in AV system", "Stage and podium", "Breakout rooms adjacent", "Private pre-function lobby"]
+    },
+    {
+      "name": "Sapphire Board Room",
+      "capacity": 20,
+      "type": "Boardroom",
+      "location": "Mezzanine floor",
+      "features": ["75-inch display screen", "Polycom conference system", "High-speed dedicated Wi-Fi", "Stationery and refreshments included"]
+    },
+    {
+      "name": "Marina Meeting Rooms (1–4)",
+      "capacity": "25 to 60 per room",
+      "type": "Flexible meeting rooms",
+      "location": "2nd floor",
+      "features": ["Modular setup", "Natural light", "AV equipment", "Catering available on request"]
+    }
+  ],
+
+  "transportation": {
+    "airport_transfer": {
+      "available": true,
+      "airport": "Chennai International Airport (MAA)",
+      "distance_km": 22,
+      "sedan_cost_inr": 1500,
+      "suv_cost_inr": 2200,
+      "booking": "Minimum 4 hours advance notice required",
+      "contact": "Front desk or concierge"
+    },
+    "local_transport": {
+      "cab_on_call": true,
+      "partner": "Meru Cabs",
+      "rental_cars": true,
+      "hotel_shuttle_to_mall": {
+        "available": true,
+        "schedule": "Every hour from 10:00 AM to 8:00 PM",
+        "destination": "Express Avenue Mall"
+      }
+    }
+  },
+
+  "policies": {
+    "cancellation": {
+      "standard": "Free cancellation up to 24 hours before check-in",
+      "non_refundable_rate": "Non-refundable rates are 15–20% cheaper but cannot be cancelled or modified",
+      "no_show": "First night's room charge will be applied"
+    },
+    "pets": {
+      "allowed": false,
+      "note": "Service animals are permitted with prior documentation"
+    },
+    "smoking": {
+      "policy": "All rooms and indoor areas are strictly non-smoking",
+      "designated_areas": "Smoking permitted on the open-air designated terrace on the 3rd floor"
+    },
+    "children": {
+      "complimentary_age": "Children below 12 years stay free when sharing parents room",
+      "extra_bed_cost_inr": 1500,
+      "baby_cot": "Available on request at no charge"
+    },
+    "id_proof": "A valid government-issued ID (Aadhaar, Passport, or Driving License) is mandatory for all Indian guests. Passport is mandatory for international guests."
+  },
+
+  "loyalty_program": {
+    "name": "Praxis Rewards",
+    "tiers": ["Silver", "Gold", "Platinum"],
+    "benefits": {
+      "Silver": "5% discount on room rates, free Wi-Fi",
+      "Gold": "10% discount on room rates, complimentary breakfast for 1, early check-in subject to availability",
+      "Platinum": "15% discount on room rates, complimentary breakfast for 2, guaranteed early check-in, complimentary spa session per stay, dedicated relationship manager"
+    },
+    "enrollment": "Free enrollment at the front desk or via hotel website"
+  },
+
+  "faq": [
+    {
+      "question": "Is breakfast included in the room rate?",
+      "answer": "Breakfast is not included in standard room rates. However, it is complimentary for Executive Suite and Presidential Suite guests, as well as for Gold and Platinum Praxis Rewards members. Breakfast at Samai restaurant is priced at INR 1,200 per person as an add-on."
+    },
+    {
+      "question": "What is the Wi-Fi policy?",
+      "answer": "Complimentary high-speed Wi-Fi is available throughout the hotel for all guests. Premium bandwidth is available for INR 500 per day for guests requiring high-speed connectivity for video streaming or large file transfers."
+    },
+    {
+      "question": "Do you offer special rates for long stays?",
+      "answer": "Yes. Guests staying 7 nights or more receive a 10% discount. Guests staying 14 nights or more receive a 20% discount. Please contact our reservations team for corporate and extended stay packages."
+    },
+    {
+      "question": "How do I make a reservation for the spa or restaurant?",
+      "answer": "You can make reservations by calling the front desk, dialling the internal extension from your room, or emailing reservations@grandpraxis.com. For Koi restaurant, advance booking of at least 24 hours is required."
+    },
+    {
+      "question": "Is there a swimming pool for children?",
+      "answer": "Yes. The infinity pool on the 10th floor has a designated children's splash zone. Children under 12 must be accompanied by an adult at all times."
+    },
+    {
+      "question": "Can I request an extra bed in my room?",
+      "answer": "Extra beds are available in Deluxe and Premier rooms for an additional INR 1,500 per night, subject to room capacity limits. Baby cots are available at no extra charge."
+    },
+    {
+      "question": "What payment methods are accepted?",
+      "answer": "We accept all major credit and debit cards (Visa, Mastercard, Amex), UPI payments, net banking, and cash in Indian Rupees. International guests may pay in major foreign currencies at the applicable exchange rate."
+    },
+    {
+      "question": "Is there a doctor or medical assistance available?",
+      "answer": "A doctor on call is available 24 hours. Please contact the front desk for any medical assistance. A basic first-aid kit is also available in every room."
+    }
+  ]
+}

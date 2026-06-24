@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Palace Hotel — AI Voice Assistant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/static/faq_style.css">
+</head>
+<body>
+    <div class="background-glow"></div>
+    <div class="app-container">
+
+        <!-- Main Assistant Card -->
+        <main class="assistant-card" id="assistantCard">
+            <header class="card-header">
+                <div class="logo">
+                    <i class="fa-solid fa-hotel logo-icon"></i>
+                    <h1>Grand Palace Assistant</h1>
+                </div>
+                <div class="status-badge" id="statusBadge">
+                    <span class="status-dot"></span>
+                    <span id="statusText">Ready</span>
+                </div>
+            </header>
+
+            <!-- Waveform + Microphone -->
+            <div class="visualizer-container">
+                <div class="waveform" id="waveform">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+                <button class="mic-btn" id="micBtn" title="Click to talk">
+                    <div class="mic-glow"></div>
+                    <i class="fa-solid fa-microphone mic-icon" id="micIcon"></i>
+                </button>
+            </div>
+
+            <!-- Conversation Display: scrollable chat log, newest at bottom.
+                 If saved history exists, script.js replaces this default
+                 greeting with the restored conversation on page load. -->
+            <section class="conversation-display" id="chatLog">
+                <div class="speech-bubble assistant-bubble" data-role="assistant">
+                    <span class="bubble-label">Assistant</span>
+                    <p class="bubble-text">Hello! I am your Grand Palace AI Voice Assistant. How can I help you today?</p>
+                </div>
+            </section>
+
+            <!-- Action Buttons -->
+            <footer class="controls-footer">
+                <button class="btn btn-secondary" id="keyboardBtn" title="Switch to text mode">
+                    <i class="fa-solid fa-keyboard"></i> Type a Question
+                </button>
+                <button class="btn btn-primary" id="stopSpeakBtn" title="Mute voice feedback">
+                    <i class="fa-solid fa-volume-xmark"></i> Stop Speaking
+                </button>
+            </footer>
+
+            <!-- Text Input Fallback -->
+            <form class="text-input-form" id="textInputForm" style="display: none;">
+                <input type="text" id="manualInput" placeholder="Type your hotel question here…" autocomplete="off">
+                <button type="submit" class="send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+        </main>
+
+        <!-- FAQ Sidebar -->
+        <aside class="faq-sidebar">
+            <h2>Ask Me Anything</h2>
+            <p class="sidebar-intro">I'm powered by AI — ask naturally. Try voice or click a topic below:</p>
+
+            <div class="faq-list">
+                <div class="faq-item" onclick="askPreset('What room types do you have and what are the prices?')">
+                    <i class="fa-solid fa-bed"></i>
+                    <span>"What rooms do you have available?"</span>
+                </div>
+                <div class="faq-item" onclick="askPreset('What time is check-in and check-out?')">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>"What are the check-in and check-out times?"</span>
+                </div>
+                <div class="faq-item" onclick="askPreset('Do you have a swimming pool and gym?')">
+                    <i class="fa-solid fa-person-swimming"></i>
+                    <span>"Is there a pool and gym?"</span>
+                </div>
+                <div class="faq-item" onclick="askPreset('What is your cancellation policy?')">
+                    <i class="fa-solid fa-calendar-xmark"></i>
+                    <span>"What is the cancellation policy?"</span>
+                </div>
+                <div class="faq-item" onclick="askPreset('Can couples check in? What ID proof is needed?')">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>"Can unmarried couples stay here?"</span>
+                </div>
+                <div class="faq-item" onclick="askPreset('How can I arrange airport pickup?')">
+                    <i class="fa-solid fa-car"></i>
+                    <span>"Can you arrange airport transfer?"</span>
+                </div>
+                <div class="faq-item" onclick="askPreset('What payment methods do you accept?')">
+                    <i class="fa-solid fa-credit-card"></i>
+                    <span>"Do you accept UPI and cards?"</span>
+                </div>
+                <div class="faq-item" onclick="askPreset('Tell me about your spa and restaurant.')">
+                    <i class="fa-solid fa-spa"></i>
+                    <span>"What dining and spa options are there?"</span>
+                </div>
+            </div>
+
+            <footer class="sidebar-footer">
+                <span class="offline-tag">
+                    <i class="fa-solid fa-brain"></i>&nbsp; RAG + Gemini AI
+                </span>
+            </footer>
+        </aside>
+
+    </div>
+
+    <script src="/static/faq_script.js"></script>
+</body>
+</html>
