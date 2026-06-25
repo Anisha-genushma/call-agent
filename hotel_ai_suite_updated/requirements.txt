@@ -9,7 +9,3 @@ google-genai
 mutagen
 httpx
 
-# Project 2 (FAQ Voicebot) — RAG dependencies
-sentence-transformers
-faiss-cpu
-numpy
